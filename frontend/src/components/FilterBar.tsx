@@ -22,8 +22,8 @@ const FilterSelect: React.FC<{
       value={value}
       onChange={onChange}
       multiple={multiple}
-      className="bg-ds-navy border border-ds-border text-ds-light-text text-sm rounded-md focus:ring-ds-green focus:border-ds-green block w-full p-2.5"
-      style={{ height: multiple ? '100px' : 'auto' }}
+      aria-label={label}
+      className={`bg-ds-navy border border-ds-border text-ds-light-text text-sm rounded-md focus:ring-ds-green focus:border-ds-green block w-full p-2.5 ${multiple ? 'h-[100px]' : ''}`}
     >
       {!multiple && <option value="All">Todos</option>}
       {options.map(opt => <option key={opt.value} value={opt.value}>{opt.label}</option>)}

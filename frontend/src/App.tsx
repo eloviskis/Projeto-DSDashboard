@@ -118,7 +118,7 @@ const App = () => {
             contents: prompt,
         });
 
-        setAiInsight(response.text);
+        setAiInsight(response.text || '');
 
       } catch (error) {
           console.error("Erro ao gerar insights:", error);
